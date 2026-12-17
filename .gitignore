@@ -1,0 +1,5 @@
+build/work/
+*.pcap
+*.pcapng
+CLAUDE.md
+notes/
